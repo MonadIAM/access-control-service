@@ -62,7 +62,7 @@
     "@fastify/cors": "11.3.0",
     "@fastify/helmet": "13.1.1",
     "@fastify/otel": "0.20.1",
-    "@grpc/grpc-js": "1.14.5",
+    "@grpc/grpc-js": "1.14.6",
     "@libpg-query/parser": "17.6.10",
     "@mikro-orm/cli": "7.1.13",
     "@mikro-orm/core": "7.1.13",
